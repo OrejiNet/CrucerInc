@@ -1,0 +1,42 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                   
+                    
+                      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                    xmlns:options="http://schemas.microsoft.com/winfx/2006/xaml/presentation/options"
+                    mc:Ignorable="options">
+
+
+    <Style TargetType="Label" x:Key="Labels">
+        <Setter Property="Foreground" Value="White" />
+    </Style>
+
+    <Style TargetType="Grid" x:Key="Grids">
+        <Setter Property="Background" Value="White" />
+    </Style>
+
+    <Style TargetType="Border" x:Key="Boders">
+        <Setter Property="Background" Value="White" />
+    </Style>
+
+    <Style TargetType="TextBlock" x:Key="CrucerINC">
+        <Setter Property="Foreground" Value="DarkBlue" />
+    </Style>
+
+    <Style TargetType="TabItem" x:Key="Tabs">
+        <Setter Property="Background" Value="Black" />
+    </Style>
+
+
+    <BitmapImage x:Key="Contraste" UriSource="../Imagenes\Display-Contrast-Dark.png"/>
+
+    <BitmapImage x:Key="Contraste2" UriSource="../Imagenes\Display-Contrast2.0.png"/>
+
+
+  
+    <Style TargetType="Grid" x:Key="Grids2">
+        <Setter Property="Background" Value="#FFDBE6EE" />
+    </Style>
+
+
+</ResourceDictionary>

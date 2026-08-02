@@ -1,0 +1,183 @@
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño.csprojAssemblyReference.cache
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\App.g.cs
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño_MarkupCompile.cache
+C:\Users\cetecom\source\repos\Diseño\Diseño\bin\Debug\Diseño.exe.config
+C:\Users\cetecom\source\repos\Diseño\Diseño\bin\Debug\Diseño.exe
+C:\Users\cetecom\source\repos\Diseño\Diseño\bin\Debug\Diseño.pdb
+C:\Users\cetecom\source\repos\Diseño\Diseño\bin\Debug\ControlzEx.dll
+C:\Users\cetecom\source\repos\Diseño\Diseño\bin\Debug\MahApps.Metro.dll
+C:\Users\cetecom\source\repos\Diseño\Diseño\bin\Debug\System.Windows.Interactivity.dll
+C:\Users\cetecom\source\repos\Diseño\Diseño\bin\Debug\ControlzEx.pdb
+C:\Users\cetecom\source\repos\Diseño\Diseño\bin\Debug\MahApps.Metro.pdb
+C:\Users\cetecom\source\repos\Diseño\Diseño\bin\Debug\MahApps.Metro.xml
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\MainWindow.g.cs
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño_MarkupCompile.lref
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\App.baml
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\MainWindow.baml
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño.g.resources
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño.Properties.Resources.resources
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño.csproj.GenerateResource.cache
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño.csproj.CoreCompileInputs.cache
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño.csproj.CopyComplete
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño.exe
+C:\Users\cetecom\source\repos\Diseño\Diseño\obj\Debug\Diseño.pdb
+C:\Users\cetecom\Downloads\Diseño\Diseño\bin\Debug\Diseño.exe.config
+C:\Users\cetecom\Downloads\Diseño\Diseño\bin\Debug\Diseño.exe
+C:\Users\cetecom\Downloads\Diseño\Diseño\bin\Debug\Diseño.pdb
+C:\Users\cetecom\Downloads\Diseño\Diseño\bin\Debug\ControlzEx.dll
+C:\Users\cetecom\Downloads\Diseño\Diseño\bin\Debug\MahApps.Metro.dll
+C:\Users\cetecom\Downloads\Diseño\Diseño\bin\Debug\System.Windows.Interactivity.dll
+C:\Users\cetecom\Downloads\Diseño\Diseño\bin\Debug\ControlzEx.pdb
+C:\Users\cetecom\Downloads\Diseño\Diseño\bin\Debug\MahApps.Metro.pdb
+C:\Users\cetecom\Downloads\Diseño\Diseño\bin\Debug\MahApps.Metro.xml
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño.csprojAssemblyReference.cache
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\MainWindow.g.cs
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\App.g.cs
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño_MarkupCompile.cache
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño_MarkupCompile.lref
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\App.baml
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\MainWindow.baml
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño.g.resources
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño.Properties.Resources.resources
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño.csproj.GenerateResource.cache
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño.csproj.CoreCompileInputs.cache
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño.csproj.CopyComplete
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño.exe
+C:\Users\cetecom\Downloads\Diseño\Diseño\obj\Debug\Diseño.pdb
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\MainWindow.g.cs
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Pagar.g.cs
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\App.g.cs
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Diseño_MarkupCompile.cache
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Diseño_MarkupCompile.lref
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\bin\Debug\Diseño.exe.config
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\bin\Debug\Diseño.exe
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\bin\Debug\Diseño.pdb
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\bin\Debug\ControlzEx.dll
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\bin\Debug\MahApps.Metro.dll
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\bin\Debug\System.Windows.Interactivity.dll
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\bin\Debug\ControlzEx.pdb
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\bin\Debug\MahApps.Metro.pdb
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\bin\Debug\MahApps.Metro.xml
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\App.baml
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\MainWindow.baml
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Pagar.baml
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Diseño.g.resources
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Diseño.Properties.Resources.resources
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Diseño.csproj.GenerateResource.Cache
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Diseño.exe
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Diseño.pdb
+E:\Visual Studio\Diseño Crucerinc Arquitectura\Diseño\obj\Debug\Diseño.csprojResolveAssemblyReference.cache
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\Diseño.exe.config
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\Diseño.exe
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\Diseño.pdb
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\ControlzEx.dll
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.dll
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\Negocio.dll
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\System.Windows.Interactivity.dll
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\Negocio.pdb
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\ControlzEx.pdb
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.pdb
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.xml
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Diseño.csprojResolveAssemblyReference.cache
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\MainWindow.g.cs
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Pagar.g.cs
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\App.g.cs
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Diseño_MarkupCompile.cache
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Diseño_MarkupCompile.lref
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\App.baml
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\MainWindow.baml
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Pagar.baml
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Diseño.g.resources
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Diseño.Properties.Resources.resources
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.GenerateResource.Cache
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Diseño.exe
+C:\Users\Cris\Desktop\Arquitectura Completo\Diseño\obj\Debug\Diseño.pdb
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Diseño.exe.config
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Diseño.exe
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Diseño.pdb
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\ControlzEx.dll
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.dll
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Negocio.dll
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\System.Windows.Interactivity.dll
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Negocio.pdb
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\ControlzEx.pdb
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.pdb
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.xml
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\MainWindow.g.cs
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Pagar.g.cs
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\App.g.cs
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño_MarkupCompile.cache
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño_MarkupCompile.lref
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\App.baml
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\MainWindow.baml
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Pagar.baml
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.g.resources
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.Properties.Resources.resources
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.GenerateResource.Cache
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.exe
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.pdb
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Diseño.exe.config
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Diseño.exe
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Diseño.pdb
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\ControlzEx.dll
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.dll
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Negocio.dll
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\System.Windows.Interactivity.dll
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Negocio.pdb
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\ControlzEx.pdb
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.pdb
+F:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.xml
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csprojAssemblyReference.cache
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\MainWindow.g.cs
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Pagar.g.cs
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\App.g.cs
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño_MarkupCompile.cache
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño_MarkupCompile.lref
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\App.baml
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\MainWindow.baml
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Pagar.baml
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.g.resources
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.Properties.Resources.resources
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.GenerateResource.cache
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.CoreCompileInputs.cache
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.CopyComplete
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.exe
+F:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.pdb
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Diseño.exe.config
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Diseño.exe
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Diseño.pdb
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\ControlzEx.dll
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.dll
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Negocio.dll
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\System.Windows.Interactivity.dll
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\Negocio.pdb
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\ControlzEx.pdb
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.pdb
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\MahApps.Metro.xml
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\MainWindow.g.cs
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Pagar.g.cs
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\App.g.cs
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño_MarkupCompile.cache
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño_MarkupCompile.lref
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\App.baml
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\MainWindow.baml
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Pagar.baml
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.g.resources
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.Properties.Resources.resources
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.GenerateResource.cache
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.CoreCompileInputs.cache
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.exe
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.pdb
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\itextsharp.dll
+D:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\itextsharp.xml
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\itextsharp.dll
+E:\Visual Studio\Arquitectura Completo\Diseño\bin\Debug\itextsharp.xml
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csprojResolveAssemblyReference.cache
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Recursos\DarkBlue.baml
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Recursos\LightBlue.baml
+E:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.CoreCompileInputs.cache
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.AssemblyReference.cache
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Recursos\DarkBlue.baml
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Recursos\LightBlue.baml
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.csproj.Up2Date
+D:\Visual Studio\Arquitectura Completo\Diseño\obj\Debug\Diseño.exe.config

@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio\\Arquitectura Completo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|d:\\visual studio\\arquitectura completo\\dise\u00F1o\\recursos\\lightblue.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|solutionrelative:dise\u00F1o\\recursos\\lightblue.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|d:\\visual studio\\arquitectura completo\\dise\u00F1o\\mainwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|solutionrelative:dise\u00F1o\\mainwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\AppData\\Local\\Temp\\.vsdbgsrc\\cc40e6c9113e8e409e66507b58c06c87fa4d9cf9f4e297b5ae16de018dfbe2c9\\WpfXamlLoader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|d:\\visual studio\\arquitectura completo\\dise\u00F1o\\pagar.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|solutionrelative:dise\u00F1o\\pagar.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|d:\\visual studio\\arquitectura completo\\dise\u00F1o\\imagenes\\crucero (1).ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|solutionrelative:dise\u00F1o\\imagenes\\crucero (1).ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4777F3C5-5A8D-44C4-A8D8-02BF402B65FA}|Negocio\\Negocio.csproj|d:\\visual studio\\arquitectura completo\\negocio\\viaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4777F3C5-5A8D-44C4-A8D8-02BF402B65FA}|Negocio\\Negocio.csproj|solutionrelative:negocio\\viaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|d:\\visual studio\\arquitectura completo\\dise\u00F1o\\recursos\\darkblue.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|solutionrelative:dise\u00F1o\\recursos\\darkblue.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|d:\\visual studio\\arquitectura completo\\dise\u00F1o\\orig_4169.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|solutionrelative:dise\u00F1o\\orig_4169.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|d:\\visual studio\\arquitectura completo\\dise\u00F1o\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83617DFB-798C-4A64-9B6F-303731966CF4}|Dise\u00F1o\\Dise\u00F1o.csproj|solutionrelative:dise\u00F1o\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4777F3C5-5A8D-44C4-A8D8-02BF402B65FA}|Negocio\\Negocio.csproj|d:\\visual studio\\arquitectura completo\\negocio\\compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4777F3C5-5A8D-44C4-A8D8-02BF402B65FA}|Negocio\\Negocio.csproj|solutionrelative:negocio\\compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1362,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WpfXamlLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\AppData\\Local\\Temp\\.vsdbgsrc\\cc40e6c9113e8e409e66507b58c06c87fa4d9cf9f4e297b5ae16de018dfbe2c9\\WpfXamlLoader.cs",
+              "ToolTip": "C:\\Users\\Admin\\AppData\\Local\\Temp\\.vsdbgsrc\\cc40e6c9113e8e409e66507b58c06c87fa4d9cf9f4e297b5ae16de018dfbe2c9\\WpfXamlLoader.cs [Solo lectura]",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswHcAAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T02:30:30.968Z",
+              "EditorCaption": " [Solo lectura]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "crucero (1).ico -  [Espa\u00F1ol (M\u00E9xico)] - Icon [256x256, 32 bits, PNG]",
+              "DocumentMoniker": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\Imagenes\\crucero (1).ico",
+              "RelativeDocumentMoniker": "Dise\u00F1o\\Imagenes\\crucero (1).ico",
+              "ToolTip": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\Imagenes\\crucero (1).ico -  [Espa\u00F1ol (M\u00E9xico)] - Icon [256x256, 32 bits, PNG]",
+              "RelativeToolTip": "Dise\u00F1o\\Imagenes\\crucero (1).ico -  [Espa\u00F1ol (M\u00E9xico)] - Icon [256x256, 32 bits, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-08-02T02:30:08.03Z",
+              "EditorCaption": " -  [Espa\u00F1ol (M\u00E9xico)] - Icon [256x256, 32 bits, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LightBlue.xaml",
+              "DocumentMoniker": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\Recursos\\LightBlue.xaml",
+              "RelativeDocumentMoniker": "Dise\u00F1o\\Recursos\\LightBlue.xaml",
+              "ToolTip": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\Recursos\\LightBlue.xaml",
+              "RelativeToolTip": "Dise\u00F1o\\Recursos\\LightBlue.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-02T02:29:42.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DarkBlue.xaml",
+              "DocumentMoniker": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\Recursos\\DarkBlue.xaml",
+              "RelativeDocumentMoniker": "Dise\u00F1o\\Recursos\\DarkBlue.xaml",
+              "ToolTip": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\Recursos\\DarkBlue.xaml",
+              "RelativeToolTip": "Dise\u00F1o\\Recursos\\DarkBlue.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-02T02:29:41.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "orig_4169.jpg -  [Espa\u00F1ol (M\u00E9xico)] - Bitmap [1920x1440, 24 bits, JPG]",
+              "DocumentMoniker": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\orig_4169.jpg",
+              "RelativeDocumentMoniker": "Dise\u00F1o\\orig_4169.jpg",
+              "ToolTip": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\orig_4169.jpg -  [Espa\u00F1ol (M\u00E9xico)] - Bitmap [1920x1440, 24 bits, JPG]",
+              "RelativeToolTip": "Dise\u00F1o\\orig_4169.jpg -  [Espa\u00F1ol (M\u00E9xico)] - Bitmap [1920x1440, 24 bits, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-08-02T02:29:05.743Z",
+              "EditorCaption": " -  [Espa\u00F1ol (M\u00E9xico)] - Bitmap [1920x1440, 24 bits, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Dise\u00F1o\\MainWindow.xaml",
+              "ToolTip": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\MainWindow.xaml",
+              "RelativeToolTip": "Dise\u00F1o\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-02T02:29:04.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pagar.xaml",
+              "DocumentMoniker": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\Pagar.xaml",
+              "RelativeDocumentMoniker": "Dise\u00F1o\\Pagar.xaml",
+              "ToolTip": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\Pagar.xaml",
+              "RelativeToolTip": "Dise\u00F1o\\Pagar.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-02T02:31:07.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\App.xaml",
+              "RelativeDocumentMoniker": "Dise\u00F1o\\App.xaml",
+              "ToolTip": "D:\\Visual Studio\\Arquitectura Completo\\Dise\u00F1o\\App.xaml",
+              "RelativeToolTip": "Dise\u00F1o\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-02T02:29:02.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Compra.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\Arquitectura Completo\\Negocio\\Compra.cs",
+              "RelativeDocumentMoniker": "Negocio\\Compra.cs",
+              "ToolTip": "D:\\Visual Studio\\Arquitectura Completo\\Negocio\\Compra.cs",
+              "RelativeToolTip": "Negocio\\Compra.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T02:28:57.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Viaje.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\Arquitectura Completo\\Negocio\\Viaje.cs",
+              "RelativeDocumentMoniker": "Negocio\\Viaje.cs",
+              "ToolTip": "D:\\Visual Studio\\Arquitectura Completo\\Negocio\\Viaje.cs",
+              "RelativeToolTip": "Negocio\\Viaje.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T02:28:54.83Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

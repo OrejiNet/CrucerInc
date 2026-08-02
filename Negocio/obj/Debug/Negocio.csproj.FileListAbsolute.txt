@@ -1,0 +1,17 @@
+C:\Users\Cris\Desktop\Arquitectura Completo\Negocio\bin\Debug\Negocio.dll
+C:\Users\Cris\Desktop\Arquitectura Completo\Negocio\bin\Debug\Negocio.pdb
+C:\Users\Cris\Desktop\Arquitectura Completo\Negocio\obj\Debug\Negocio.dll
+C:\Users\Cris\Desktop\Arquitectura Completo\Negocio\obj\Debug\Negocio.pdb
+C:\Users\Cris\Desktop\Arquitectura Completo\Negocio\obj\Debug\Negocio.csprojResolveAssemblyReference.cache
+E:\Visual Studio\Arquitectura Completo\Negocio\bin\Debug\Negocio.dll
+E:\Visual Studio\Arquitectura Completo\Negocio\bin\Debug\Negocio.pdb
+E:\Visual Studio\Arquitectura Completo\Negocio\obj\Debug\Negocio.dll
+E:\Visual Studio\Arquitectura Completo\Negocio\obj\Debug\Negocio.pdb
+D:\Visual Studio\Arquitectura Completo\Negocio\bin\Debug\Negocio.dll
+D:\Visual Studio\Arquitectura Completo\Negocio\bin\Debug\Negocio.pdb
+D:\Visual Studio\Arquitectura Completo\Negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+D:\Visual Studio\Arquitectura Completo\Negocio\obj\Debug\Negocio.dll
+D:\Visual Studio\Arquitectura Completo\Negocio\obj\Debug\Negocio.pdb
+E:\Visual Studio\Arquitectura Completo\Negocio\obj\Debug\Negocio.csprojResolveAssemblyReference.cache
+E:\Visual Studio\Arquitectura Completo\Negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+D:\Visual Studio\Arquitectura Completo\Negocio\obj\Debug\Negocio.csproj.AssemblyReference.cache

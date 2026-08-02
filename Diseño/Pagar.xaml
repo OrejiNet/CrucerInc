@@ -1,0 +1,57 @@
+﻿<Controls:MetroWindow x:Class="Diseño.Pagar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Diseño"
+        mc:Ignorable="d"
+        Title="Portal de Compra" Height="571" Width="379"
+                       
+                     Icon="D:\Visual Studio\Arquitectura Completo\Diseño\Imagenes\crucero (1).ico" FontFamily="Stencil" WindowStartupLocation="CenterScreen"
+                      >
+    <Grid Margin="0,0,403,0">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="375*"/>
+            <RowDefinition Height="166*"/>
+        </Grid.RowDefinitions>
+        <Label  Content="Rut Cliente :" HorizontalAlignment="Left" Height="30" Margin="20,30,-120,0" VerticalAlignment="Top" Width="100" FontFamily="Segoe UI"/>
+        <TextBox x:Name="TXTRUTCLIENTE"  Controls:TextBoxHelper.Watermark="Ingrese su rut (19.123.123-9)" HorizontalAlignment="Left" Height="30" Margin="100,30,-345,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="245"/>
+        <TextBox HorizontalAlignment="Left" Height="23" Margin="93,102,-93,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="0"/>
+        <TextBox x:Name="TXTNOMBRECLIENTE" Controls:TextBoxHelper.Watermark="Nombre Cliente" HorizontalAlignment="Left" Height="30" Margin="25,81,-159,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="134" RenderTransformOrigin="0.978,0.517"/>
+        <TextBox x:Name="TXTAPELLIDOCLIENTE" Controls:TextBoxHelper.Watermark="Apellido Cliente" HorizontalAlignment="Left" Height="30" Margin="182,80,-345,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="163"/>
+        <Label Content="Celular:" HorizontalAlignment="Left" Height="30" Margin="25,136,-126,0" VerticalAlignment="Top" Width="101" FontFamily="Segoe UI"/>
+        <TextBox x:Name="TXTCELULARCLIENTE" Controls:TextBoxHelper.Watermark="Confirmar Celular" HorizontalAlignment="Left" Height="30" Margin="100,136,-345,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="245"/>
+        <Label Content="Medio de Pago:" HorizontalAlignment="Left" Height="30" Margin="25,370,-130,0" VerticalAlignment="Top" Width="105" FontFamily="Segoe UI" RenderTransformOrigin="0.5,0.167" Grid.RowSpan="2"/>
+        <Label Content="Email:" HorizontalAlignment="Left" Height="30" Margin="25,190,-126,0" VerticalAlignment="Top" Width="101" FontFamily="Segoe UI"/>
+        <TextBox x:Name="TXTCORREOCLIENTE" Controls:TextBoxHelper.Watermark="Confirmar correo electronico" HorizontalAlignment="Left" Height="30" Margin="100,192,-345,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="245" LostFocus="TXTCORREOCLIENTE_LostFocus" />
+        <ComboBox x:Name="CMBONACIONALIDAD" HorizontalAlignment="Left" Margin="130,370,-264,141" Width="134" SelectionChanged="CMBONACIONALIDAD_SelectionChanged" Grid.RowSpan="2"/>
+        <RadioButton x:Name="BOLETA" Content="Boleta" HorizontalAlignment="Left" Height="20" Margin="30,40,-120,0" VerticalAlignment="Top" Width="90" RenderTransformOrigin="0.556,0" Grid.Row="1"/>
+        <TextBox x:Name="TXTNOMBREDESTINATARIO" Controls:TextBoxHelper.Watermark="Nombre Destinatario" HorizontalAlignment="Left" Height="30" Margin="30,315,-164,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="134" RenderTransformOrigin="0.978,0.517" />
+        <TextBox x:Name="TXTAPELLIDODESTINATARIO" Controls:TextBoxHelper.Watermark="Apellido Destinatario" HorizontalAlignment="Left" Height="30" Margin="190,315,-345,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="155"/>
+        <Label  Content="Rut Pasajero/Destinatario:" HorizontalAlignment="Left" Height="30" Margin="20,265,-170,0" VerticalAlignment="Top" Width="150" FontFamily="Segoe UI"/>
+        <TextBox x:Name="TXTRUTDESTINATARIO"  Controls:TextBoxHelper.Watermark="Ingrese su rut (19.123.123-9)" HorizontalAlignment="Left" Height="30" Margin="175,265,-345,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="170"/>
+        <Grid HorizontalAlignment="Left" Height="77" Margin="0,90,-380,-1" VerticalAlignment="Top" Width="380" Style="{DynamicResource Grids2}" Grid.Row="1">
+            <Controls:Tile Content="" HorizontalAlignment="Left" Height="Auto" Margin="10,20,0,12" Width="55" Foreground="#FF36AECF" FontFamily="Swis721 LtEx BT" Click="Tile_Salir" RenderTransformOrigin="2,-1.833">
+                <Controls:Tile.Background>
+                    <ImageBrush ImageSource="Imagenes/Back.png"/>
+                </Controls:Tile.Background>
+            </Controls:Tile>
+            <Controls:Tile Content="" HorizontalAlignment="Left" Height="60" Margin="290,10,0,0" VerticalAlignment="Top" Width="59" FontFamily="Swis721 LtEx BT" Foreground="#FF33ADCF" Click="Tile_Pagar">
+                <Controls:Tile.Background>
+                    <ImageBrush ImageSource="Imagenes/Pay.png"/>
+                </Controls:Tile.Background>
+            </Controls:Tile>
+        </Grid>
+        <Grid HorizontalAlignment="Left" Height="55" Margin="120,100,-230,0" VerticalAlignment="Top" Width="110" Grid.Row="1">
+            <Grid.Background>
+                <ImageBrush ImageSource="Imagenes/logo.png"/>
+            </Grid.Background>
+        </Grid>
+        <Grid HorizontalAlignment="Left" Height="45" Margin="240,105,-270,0" VerticalAlignment="Top" Width="30" Grid.Row="1">
+            <Grid.Background>
+                <ImageBrush ImageSource="Imagenes/gmail.png"/>
+            </Grid.Background>
+        </Grid>
+    </Grid>
+</Controls:MetroWindow>

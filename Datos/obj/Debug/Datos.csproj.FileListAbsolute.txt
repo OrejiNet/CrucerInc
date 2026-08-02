@@ -1,0 +1,11 @@
+D:\Visual Studio\Arquitectura Completo\Datos\bin\Debug\Datos.dll
+D:\Visual Studio\Arquitectura Completo\Datos\bin\Debug\Datos.pdb
+D:\Visual Studio\Arquitectura Completo\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+D:\Visual Studio\Arquitectura Completo\Datos\obj\Debug\Datos.dll
+D:\Visual Studio\Arquitectura Completo\Datos\obj\Debug\Datos.pdb
+E:\Visual Studio\Arquitectura Completo\Datos\bin\Debug\Datos.dll
+E:\Visual Studio\Arquitectura Completo\Datos\bin\Debug\Datos.pdb
+E:\Visual Studio\Arquitectura Completo\Datos\obj\Debug\Datos.csprojResolveAssemblyReference.cache
+E:\Visual Studio\Arquitectura Completo\Datos\obj\Debug\Datos.dll
+E:\Visual Studio\Arquitectura Completo\Datos\obj\Debug\Datos.pdb
+D:\Visual Studio\Arquitectura Completo\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
